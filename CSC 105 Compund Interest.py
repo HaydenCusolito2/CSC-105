@@ -1,0 +1,6 @@
+PV = float(input("Please enter the present value or principal amount to be invested: "))
+r = (float(input("Please enter the annual nominal interest rate as a percentage: "))/100)
+t = float(input("Please enter the number of years or time periods for the investment: "))
+m = float(input("Please enter the number of times compounding per time period: "))
+FV = PV * (1 + (r/m))**(m * t)
+print(f"The final value of your investment is ${FV:.2f}")
